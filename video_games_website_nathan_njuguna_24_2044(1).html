@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Gaming Hub - FINAL BOSS</title>
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f172a,#4c1d95,#db2777);
+    color:white;
+}
+
+/* Loader */
+#loader {
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+header {text-align:center;padding:30px;}
+
+nav {
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    background:rgba(255,255,255,0.1);
+    padding:10px;
+}
+
+nav a {color:white;text-decoration:none;font-weight:bold;}
+nav a:hover {color:#ff00ff;}
+
+section {padding:30px;}
+
+.card {
+    background:rgba(255,255,255,0.1);
+    padding:15px;
+    margin:15px 0;
+    border-radius:15px;
+    transition:0.3s;
+}
+.card:hover {transform:scale(1.07); box-shadow:0 0 20px pink;}
+
+button {
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(90deg,blue,purple,pink);
+    color:white;
+    cursor:pointer;
+}
+button:hover {opacity:0.8;}
+
+img {width:100%;border-radius:10px;}
+
+/* Dark mode */
+.dark {background:black;color:white;}
+
+footer {text-align:center;padding:15px;background:black;}
+
+</style>
+</head>
+<body>
+
+<div id="loader"><h1>Loading Elite Gaming Hub...</h1></div>
+
+<header>
+<h1>🔥 FINAL BOSS GAMING HUB</h1>
+<p>Nathan Njuguna | 24-2044</p>
+<button onclick="toggleMode()">Toggle Mode</button>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#players">Players</a>
+<a href="#media">Media</a>
+</nav>
+
+<section id="home">
+<h1>Video Games World</h1>
+<h2>Popular Games</h2>
+<h3>Gaming Genres</h3>
+<h4>Top Players</h4>
+
+<p><b>Video games are an exciting form of entertainment that connect players worldwide, offering immersive experiences, competitive challenges, creative storytelling, and endless opportunities for fun, learning, and social interaction.</b></p>
+
+<p><u>Gaming improves coordination and strategic thinking skills for players worldwide today.</u></p>
+<p><u>Online multiplayer games allow friends to connect and compete globally.</u></p>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e">
+</div>
+
+<p>H<sub>2</sub>O CO<sub>2</sub> O<sub>2</sub> N<sub>2</sub></p>
+<p>X<sub>1</sub> X<sub>2</sub> X<sub>3</sub> X<sub>4</sub></p>
+
+<p><del>Old Game</del></p>
+<p><mark>Fortnite</mark></p>
+
+<p>"Gaming is life."</p>
+
+<blockquote>
+Gaming builds skill.<br>
+Gaming builds community.<br>
+Gaming builds legends.<br>
+Gaming builds fun.
+</blockquote>
+
+<hr><hr>
+
+<pre>
+Practice daily.
+Win consistently.
+Become elite.
+</pre>
+</section>
+
+<section id="players">
+<h2>🔥 Top Players</h2>
+<div class="card">Faker</div>
+<div class="card">s1mple</div>
+<div class="card">Bugha</div>
+<div class="card">TenZ</div>
+</section>
+
+<section id="media">
+<h2>🎥 Media</h2>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605902711622-cfb43c44367f">
+</div>
+<div class="card">
+<iframe width="100%" height="300" src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+</div>
+</section>
+
+<footer>
+<p>© 2026 FINAL BOSS SITE</p>
+</footer>
+
+<script>
+window.onload = function() {
+    document.getElementById("loader").style.display = "none";
+};
+
+function toggleMode() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
